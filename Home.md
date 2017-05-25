@@ -1,5 +1,7 @@
 ## Sitemap
 
+Each item could roughly represent one page. 
+
 - Language
   - Live Environment
   - Basic Syntax tutorial
